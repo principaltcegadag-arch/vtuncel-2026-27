@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VTUNCEL 2026–27 | VTU National Conference on Engineering Librarianship</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#061224',
+              900: '#0B1F3A',
+              800: '#122E54',
+              700: '#1A3F70',
+            },
+            ai: {
+              cyan: '#06B6D4',
+              teal: '#0D9488',
+            },
+            gold: {
+              400: '#FBBF24',
+              500: '#D4A017',
+              600: '#B8860B',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-pattern {
+      background-color: #0B1F3A;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(6, 182, 212, 0.22) 0px, transparent 50%),
+        radial-gradient(at 85% 80%, rgba(212, 160, 23, 0.16) 0px, transparent 50%),
+        linear-gradient(135deg, #061224 0%, #0B1F3A 55%, #122E54 100%);
+    }
+    .tab-active {
+      background-color: #0B1F3A;
+      color: #FBBF24;
+      border-color: #0B1F3A;
+    }
+    .copy-toast {
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Top Bar -->
+  <div class="bg-navy-950 text-slate-200 text-xs py-2 px-4 border-b border-navy-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span>📞 0831 249 8191</span>
+        <a href="mailto:libconference@vtu.ac.in" class="hover:text-gold-400 transition">✉️ libconference@vtu.ac.in</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="https://consortium.vtu.ac.in" target="_blank" rel="noopener" class="hover:text-ai-cyan transition">consortium.vtu.ac.in</a>
+        <span>•</span>
+        <a href="https://vtu.ac.in" target="_blank" rel="noopener" class="hover:text-ai-cyan transition">vtu.ac.in</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-navy-900 border-2 border-gold-500 flex items-center justify-center text-gold-400 font-serif font-bold text-sm">
+          VTU
+        </div>
+        <div class="leading-tight">
+          <div class="font-bold text-navy-900 text-sm sm:text-base tracking-tight">VTUNCEL 2026–27</div>
+          <div class="text-[11px] text-slate-500 hidden sm:block">25–27 Feb 2027 • Belagavi</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#about" class="hover:text-navy-900 transition">About</a>
+        <a href="#themes" class="hover:text-navy-900 transition">Themes</a>
+        <a href="#dates" class="hover:text-navy-900 transition">Dates & Fees</a>
+        <a href="#submission" class="hover:text-navy-900 transition">Paper Guidelines</a>
+        <a href="#committee" class="hover:text-navy-900 transition">Committee</a>
+        <a href="#schedule" class="hover:text-navy-900 transition">Schedule</a>
+        <a href="#venue" class="hover:text-navy-900 transition">Venue & Stay</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-navy-900 text-gold-400 hover:bg-navy-800 transition">Contact</a>
+      </nav>
+
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-md text-navy-900 hover:bg-slate-100" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#about" class="block py-1.5 text-slate-700 hover:text-navy-900">About</a>
+      <a href="#themes" class="block py-1.5 text-slate-700 hover:text-navy-900">Themes</a>
+      <a href="#dates" class="block py-1.5 text-slate-700 hover:text-navy-900">Dates & Fees</a>
+      <a href="#submission" class="block py-1.5 text-slate-700 hover:text-navy-900">Paper Guidelines</a>
+      <a href="#committee" class="block py-1.5 text-slate-700 hover:text-navy-900">Committee</a>
+      <a href="#schedule" class="block py-1.5 text-slate-700 hover:text-navy-900">Schedule</a>
+      <a href="#venue" class="block py-1.5 text-slate-700 hover:text-navy-900">Venue & Stay</a>
+      <a href="#contact" class="block py-1.5 text-navy-900 font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
+      <div class="text-center max-w-4xl mx-auto">
+        <p class="text-gold-400 text-sm sm:text-base font-medium mb-2 tracking-wide">
+          ವಿಶ್ವೇಶ್ವರಯ್ಯ ತಾಂತ್ರಿಕ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಬೆಳಗಾವಿ
+        </p>
+        <p class="uppercase tracking-widest text-xs sm:text-sm text-cyan-200 font-semibold mb-4">
+          Visvesvaraya Technological University (VTU), Belagavi • State Technological University, Govt. of Karnataka
+        </p>
+        <div class="inline-block px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm text-gold-400 font-medium mb-6">
+          Department of Library &amp; Information Centre &amp; VTU Consortium
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-4">
+          VTU National Conference on <span class="text-gold-400">Engineering Librarianship</span> 2026–27
+        </h1>
+
+        <p class="text-lg sm:text-2xl text-cyan-100 font-light italic mb-8">
+          Sub-theme: “Engineering Libraries in the AI Era: Transforming Knowledge, Research and Innovation.”
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-4 text-sm sm:text-base mb-10">
+          <div class="px-5 py-2.5 rounded-xl bg-navy-800/80 border border-cyan-500/40 flex items-center gap-2">
+            <span>📅</span> <strong>25th – 27th February 2027</strong>
+          </div>
+          <div class="px-5 py-2.5 rounded-xl bg-navy-800/80 border border-gold-500/40 flex items-center gap-2">
+            <span>📍</span> <strong>“Jnana Sangama”, VTU, Belagavi, Karnataka</strong>
+          </div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="max-w-xl mx-auto grid grid-cols-4 gap-3 sm:gap-4 mb-10">
+          <div class="bg-white/10 backdrop-blur rounded-xl p-3 border border-white/15">
+            <div id="cd-days" class="text-2xl sm:text-3xl font-extrabold text-gold-400">--</div>
+            <div class="text-[11px] uppercase tracking-wider text-slate-300">Days</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur rounded-xl p-3 border border-white/15">
+            <div id="cd-hours" class="text-2xl sm:text-3xl font-extrabold text-gold-400">--</div>
+            <div class="text-[11px] uppercase tracking-wider text-slate-300">Hours</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur rounded-xl p-3 border border-white/15">
+            <div id="cd-minutes" class="text-2xl sm:text-3xl font-extrabold text-gold-400">--</div>
+            <div class="text-[11px] uppercase tracking-wider text-slate-300">Mins</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur rounded-xl p-3 border border-white/15">
+            <div id="cd-seconds" class="text-2xl sm:text-3xl font-extrabold text-gold-400">--</div>
+            <div class="text-[11px] uppercase tracking-wider text-slate-300">Secs</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="#dates" class="px-7 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold shadow-lg transition">
+            Register &amp; Payment Details
+          </a>
+          <a href="#submission" class="px-7 py-3.5 rounded-xl bg-ai-cyan/20 hover:bg-ai-cyan/30 border border-ai-cyan text-white font-semibold transition">
+            Paper Submission Guidelines
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">Overview</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">About the Organizers &amp; Conference</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Visvesvaraya Technological University (VTU)</h3>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+            Visvesvaraya Technological University (VTU), Belagavi, is one of India’s largest technological universities, established in 1998 and named after Bharat Ratna Sir M. Visvesvaraya. Headquartered in Belagavi, Karnataka, VTU governs and affiliates hundreds of engineering, technology, and management colleges across the state. Known for innovation, research, quality technical education, and industry-academia collaboration, its serene Jnana Sangama campus provides an inspiring environment for learning and technological advancement.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Sri S.G. Balekundri Central Library</h3>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+            Named in 2017 in honour of Sri S.G. Balekundri, a visionary civil engineer who made remarkable contributions to India’s infrastructure in irrigation, water supply, and power projects, the Central Library &amp; Information Centre reflects his pivotal role in VTU’s establishment. As a hub of knowledge and innovation, it offers extensive print and digital resources to empower the VTU community and foster academic excellence.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-navy-900 mb-3">VTU Consortium — Empowering Access</h3>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+            Launched in 2014 in response to AICTE and INDEST policies, the VTU Consortium marks over a decade of impactful service providing equitable, cost-effective access to thousands of scholarly e-journals, e-books, databases, and learning tools. Supporting 200+ affiliated and autonomous institutions across Karnataka, it enables remote access, training, and usage analytics, setting a national benchmark in e-resource management.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-900 text-white border border-navy-800 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-gold-400 mb-3">VTUNCEL 2026–27 Conference</h3>
+          <p class="text-slate-200 leading-relaxed text-sm sm:text-base">
+            Building on the success of the previous edition, VTUNCEL 2026–27 focuses on <em>“Engineering Libraries in the AI Era: Transforming Knowledge, Research and Innovation.”</em> It brings together Librarians, Information Scientists, Academicians, Research Scholars, and IT Professionals to share innovative practices, digital solutions, and emerging trends shaping the future of library and information services.
+          </p>
+        </div>
+      </div>
+
+      <!-- Objectives & Calling All -->
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 p-6 rounded-2xl border border-slate-200 bg-white">
+          <h3 class="text-lg font-bold text-navy-900 mb-4">Objectives of the Conference</h3>
+          <ol class="space-y-2.5 text-sm sm:text-base text-slate-700 list-decimal list-inside">
+            <li>To provide a national platform for sharing knowledge, best practices, and innovations in engineering librarianship.</li>
+            <li>To explore advanced strategies for enhancing research support, academic integrity, and scholarly communication in technical institutions.</li>
+            <li>To foster collaboration among engineering libraries, industries, and professional organizations for resource sharing.</li>
+            <li>To highlight the adoption of digital technologies, Artificial Intelligence (AI), and data-driven systems in modern library services.</li>
+            <li>To equip library professionals with future-ready skills to meet the evolving needs of engineering education, research, and innovation.</li>
+          </ol>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-cyan-50 border border-cyan-200">
+          <h3 class="text-lg font-bold text-navy-900 mb-4">Calling All Participants</h3>
+          <ul class="space-y-2 text-sm sm:text-base text-navy-900 font-medium">
+            <li class="flex items-center gap-2"><span class="text-ai-teal">▸</span> Librarians &amp; Library Professionals</li>
+            <li class="flex items-center gap-2"><span class="text-ai-teal">▸</span> Information Scientists</li>
+            <li class="flex items-center gap-2"><span class="text-ai-teal">▸</span> Academicians &amp; Faculty Members</li>
+            <li class="flex items-center gap-2"><span class="text-ai-teal">▸</span> Research Scholars &amp; Students</li>
+            <li class="flex items-center gap-2"><span class="text-ai-teal">▸</span> IT Professionals &amp; Industry Representatives</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conference Themes -->
+  <section id="themes" class="py-16 sm:py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">Call for Papers</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Conference Highlights &amp; Sub-Themes</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Key Highlights: AI in Library Services • Digital Libraries &amp; Resource Sharing • Smart Library &amp; User Experience • Research Support &amp; Academic Integrity • Best Practices of AI Implementation
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-ai-teal mb-1">Track 01</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Emerging Trends in Library and Information Science</h3>
+          <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>AI, Machine Learning, and Data Analytics in Libraries</li>
+            <li>Cloud-based Library Services and Transformation</li>
+            <li>Open Educational Resources (OER) and Open Access Publishing</li>
+            <li>E-Resource Management Systems (ERMS) and Digital Repositories</li>
+            <li>User Experience (UX) and Human-Centered Library Design</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-ai-teal mb-1">Track 02</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Engineering Librarianship</h3>
+          <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Specialized Information Resources and Services for Engineering and Technology</li>
+            <li>Integrated digital information systems and services for Research, Innovative Practice, and Startups</li>
+            <li>Knowledge Management in Technical Institutions</li>
+            <li>Best Practices in Consortium-based Resource Sharing</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-ai-teal mb-1">Track 03</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Technology and Innovation in LIS</h3>
+          <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Blockchain, IoT, and Smart Libraries</li>
+            <li>Consortium-based centralized and shared Integrated Library Systems (ILS)</li>
+            <li>Data Curation, Research Data Management, and Digital Preservation</li>
+            <li>Virtual and Augmented Reality Applications in Libraries</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-ai-teal mb-1">Track 04</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-3">Library Leadership and Policy</h3>
+          <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Ethics, Copyright, and Intellectual Property Rights in the digital information environment</li>
+            <li>Need for specialized academic programs in Engineering Librarianship</li>
+            <li>Policy Frameworks for Academic and Engineering Libraries</li>
+            <li>Sustainable Development Goals (SDGs) in engineering librarianship and services</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Dates, Fees & Payment -->
+  <section id="dates" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">Plan Your Participation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Important Dates, Fees &amp; Payment</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Deadlines -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="text-lg font-bold text-navy-900 mb-4 flex items-center gap-2">📅 Key Deadlines</h3>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Abstract Submission</span>
+              <span class="font-bold text-navy-900">10th Jan 2027</span>
+            </div>
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Full Paper Submission</span>
+              <span class="font-bold text-navy-900">31st Jan 2027</span>
+            </div>
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Registration Deadline</span>
+              <span class="font-bold text-navy-900">12th Feb 2027</span>
+            </div>
+            <div class="flex justify-between items-center p-3 rounded-xl bg-navy-900 text-white">
+              <span class="font-medium">Conference Dates</span>
+              <span class="font-bold text-gold-400">25th–27th Feb 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fees -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="text-lg font-bold text-navy-900 mb-4 flex items-center gap-2">💳 Registration Fees</h3>
+          <div class="space-y-3 text-sm mb-4">
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Professionals / Faculty</span>
+              <span class="font-bold text-lg text-navy-900">₹500</span>
+            </div>
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Industry Participants</span>
+              <span class="font-bold text-lg text-navy-900">₹2,500</span>
+            </div>
+            <div class="flex justify-between items-center p-3 rounded-xl bg-white border border-slate-200">
+              <span class="font-medium text-slate-700">Accompanying Persons</span>
+              <span class="font-bold text-lg text-navy-900">₹750</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600 bg-cyan-50 border border-cyan-100 rounded-xl p-3">
+            <strong>Includes:</strong> Conference kit, access to all sessions, lunch &amp; refreshments, and e-certificate.
+          </p>
+        </div>
+
+        <!-- Bank Details -->
+        <div class="p-6 rounded-2xl bg-navy-900 text-white border border-navy-800">
+          <h3 class="text-lg font-bold text-gold-400 mb-2 flex items-center gap-2">🏦 Mode of Payment</h3>
+          <p class="text-xs text-slate-300 mb-4">
+            NEFT / RTGS / UPI only in favour of “Finance Officer, VTU, Belagavi”. No DD or Cheques accepted.
+          </p>
+          <div class="space-y-2.5 text-sm">
+            <div class="p-2.5 rounded-lg bg-navy-800/80 flex justify-between items-center gap-2">
+              <div>
+                <div class="text-[11px] text-slate-400">Account Name</div>
+                <div class="font-medium text-xs">The Finance Officer, VTU, Belagavi</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-navy-800/80 flex justify-between items-center gap-2">
+              <div>
+                <div class="text-[11px] text-slate-400">Account Number</div>
+                <div class="font-mono font-bold text-gold-400">54003362309</div>
+              </div>
+              <button onclick="copyText('54003362309', 'Account No.')" class="text-xs px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 transition">Copy</button>
+            </div>
+            <div class="p-2.5 rounded-lg bg-navy-800/80 flex justify-between items-center gap-2">
+              <div>
+                <div class="text-[11px] text-slate-400">Bank &amp; Branch</div>
+                <div class="font-medium text-xs">SBI, VTU Campus Branch, Belagavi</div>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-navy-800/80 flex justify-between items-center gap-2">
+              <div>
+                <div class="text-[11px] text-slate-400">IFSC Code</div>
+                <div class="font-mono font-bold text-gold-400">SBIN0040649</div>
+              </div>
+              <button onclick="copyText('SBIN0040649', 'IFSC Code')" class="text-xs px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 transition">Copy</button>
+            </div>
+            <div class="p-2.5 rounded-lg bg-navy-800/80 flex justify-between items-center gap-2">
+              <div>
+                <div class="text-[11px] text-slate-400">UPI ID</div>
+                <div class="font-mono font-bold text-cyan-300">fovtu@sbi</div>
+              </div>
+              <button onclick="copyText('fovtu@sbi', 'UPI ID')" class="text-xs px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 transition">Copy</button>
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-300 mt-4">
+            Email registration form &amp; payment details to <a href="mailto:libconference@vtu.ac.in" class="text-gold-400 underline">libconference@vtu.ac.in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paper Submission Guidelines -->
+  <section id="submission" class="py-16 sm:py-20 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">For Authors</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Paper Submission Guidelines</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-6 mb-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200">
+          <h3 class="text-lg font-bold text-navy-900 mb-3">Submission Rules</h3>
+          <ul class="space-y-2.5 text-sm text-slate-700 list-disc list-inside">
+            <li>Original research or practical experience relevant to the conference theme and sub-themes.</li>
+            <li>Submit full papers as an email attachment to <a href="mailto:libconference@vtu.ac.in" class="text-ai-teal font-semibold underline">libconference@vtu.ac.in</a>.</li>
+            <li>Maximum length: <strong>3,000 words</strong>, including an abstract of <strong>100–200 words</strong> (objectives, methods, findings, conclusions).</li>
+            <li>Title must be followed by author name(s), affiliation(s), postal address(es), and email ID(s).</li>
+            <li>Accompanied by a declaration letter stating the work is original and not published/presented elsewhere.</li>
+            <li>Peer-reviewed and approved papers will be accepted for oral presentation.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200">
+          <h3 class="text-lg font-bold text-navy-900 mb-3">Formatting Requirements</h3>
+          <div class="grid sm:grid-cols-2 gap-3 text-sm">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>File Format:</strong> MS Word (.doc/.docx)</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Font:</strong> Times New Roman, 12 pt</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Line Spacing:</strong> 1.5 throughout</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Page Setup:</strong> A4, 1-inch margins</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Length:</strong> 3–8 pages (incl. refs)</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Keywords:</strong> 2–5 after abstract</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>References:</strong> APA Style (latest ed.)</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100"><strong>Figures/Tables:</strong> High-res, captioned</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-gradient-to-r from-navy-900 to-navy-800 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-lg font-bold text-gold-400">Proceedings &amp; Publication</h3>
+          <p class="text-sm text-slate-200 mt-1 max-w-3xl">
+            Selected presented papers will be published in e-book conference proceedings with an <strong>ISBN</strong> after plagiarism check. Selected and extended papers will be considered for <strong>SCOPUS-indexed publication</strong>. Best Paper Presentation will be awarded.
+          </p>
+        </div>
+        <a href="mailto:libconference@vtu.ac.in?subject=Paper%20Submission%20-%20VTUNCEL%202026-27" class="shrink-0 px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm transition">
+          Submit Paper via Email
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patrons & Committee -->
+  <section id="committee" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">Leadership</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Conference Patrons &amp; Committees</h2>
+        <p class="text-slate-600 mt-2 text-sm">
+          Governance &amp; organizing member names are cross-referenced from the 2025 edition brochure where marked for nomination in 2026–27.
+        </p>
+      </div>
+
+      <!-- Key Patrons -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-xl">SV</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Chief Patron</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. S. Vidyashankar</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Vice Chancellor, VTU, Belagavi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-xl">PR</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Patron</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. Prasad B. Rampure</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Registrar, VTU, Belagavi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-xl">UU</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Patron</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. Ujwal U. J.</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Registrar (Evaluation), VTU, Belagavi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-xl">PN</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Patron</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. Prashantha Nayaka G.</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Finance Officer, VTU, Belagavi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-cyan-50 border border-cyan-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-800 text-cyan-200 flex items-center justify-center font-serif font-bold text-xl">SH</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Conference Director</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. Siddamallaiah H.</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Advisor, VTU Consortium, VTU, Belagavi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-cyan-50 border border-cyan-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-800 text-cyan-200 flex items-center justify-center font-serif font-bold text-xl">SK</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Rapporteur General</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. S. F. Kattimani</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Chief Librarian, KLE Tech University, Hubballi</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-cyan-50 border border-cyan-200 text-center sm:col-span-2">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-xl">ST</div>
+          <div class="text-xs font-bold uppercase text-ai-teal">Organizing Chair &amp; Secretary</div>
+          <h3 class="font-bold text-navy-900 mt-1">Dr. Somaraya B. Tallolli</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Librarian &amp; Coordinator, VTU Consortium, VTU, Belagavi</p>
+        </div>
+      </div>
+
+      <!-- Searchable Directory -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <h3 class="text-lg font-bold text-navy-900">Governing Council, Steering &amp; Organizing Committee</h3>
+          <input id="committee-search" type="text" placeholder="Search member, role or college..." class="w-full sm:w-72 px-4 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-ai-cyan bg-white" />
+        </div>
+        <div id="committee-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-96 overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="py-16 sm:py-20 bg-slate-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">3-Day Agenda</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Tentative Programme Schedule</h2>
+      </div>
+
+      <div class="flex justify-center gap-2 sm:gap-4 mb-8 flex-wrap">
+        <button onclick="switchDay(1)" id="tab-day-1" class="tab-active px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold transition">Day 1 • 25 Feb 2027</button>
+        <button onclick="switchDay(2)" id="tab-day-2" class="bg-white text-slate-700 px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold hover:bg-slate-50 transition">Day 2 • 26 Feb 2027</button>
+        <button onclick="switchDay(3)" id="tab-day-3" class="bg-white text-slate-700 px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold hover:bg-slate-50 transition">Day 3 • 27 Feb 2027</button>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div id="schedule-content" class="divide-y divide-slate-100"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venue & Accommodation -->
+  <section id="venue" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-ai-teal font-semibold uppercase tracking-wider text-xs">Travel &amp; Stay</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">How to Reach Belagavi &amp; Accommodation</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mb-10">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-2xl mb-2">✈️</div>
+          <h3 class="font-bold text-navy-900 mb-2">By Air</h3>
+          <p class="text-sm text-slate-600">Belagavi Airport (IXG) is located ~12 km from the city with regular flights connecting Bengaluru, Mumbai, and Hyderabad. Taxis and buses are available.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-2xl mb-2">🛣️</div>
+          <h3 class="font-bold text-navy-900 mb-2">By Road</h3>
+          <p class="text-sm text-slate-600">Well connected by national highways and state roads. KSRTC and private buses operate frequent services from Bengaluru, Pune, Mumbai, Goa, and nearby cities.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-2xl mb-2">🚆</div>
+          <h3 class="font-bold text-navy-900 mb-2">By Train</h3>
+          <p class="text-sm text-slate-600">Belagavi Railway Station lies on the Miraj–Londa route with connections to Bengaluru, Mumbai, Pune, and Hubballi.</p>
+        </div>
+      </div>
+
+      <!-- Hotels Directory -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 mb-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-navy-900">Accommodation &amp; Nearby Hotels</h3>
+            <p class="text-xs text-slate-600">University hostel accommodation is arranged on a first-come, first-served basis for VTU-affiliated institutions.</p>
+          </div>
+          <input id="hotel-search" type="text" placeholder="Search hotel name or area..." class="w-full sm:w-72 px-4 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-ai-cyan bg-white" />
+        </div>
+        <div id="hotel-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-80 overflow-y-auto pr-1"></div>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-cyan-50 border border-cyan-200 text-center text-sm text-navy-900">
+        <strong>Places to Visit Near &amp; Around Belagavi:</strong> Ghataprabha Bird Sanctuary • Kittur Fort &amp; Palace • Kamala Basadi • Halasi Temples • Goa
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 sm:py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-gold-400 font-semibold uppercase tracking-wider text-xs">Get in Touch</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Contact Us</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+          <h3 class="text-gold-400 font-bold mb-2">Organising Secretary</h3>
+          <p class="font-semibold">Dr. Somaraya B. Tallolli</p>
+          <p class="text-sm text-slate-300 mt-1">VTUNCEL 2026–27, Visvesvaraya Technological University, “Jnana Sangama”, Belagavi – 590018, Karnataka, India</p>
+          <p class="text-sm text-cyan-300 mt-3">Mob.: 9449960206</p>
+          <p class="text-sm text-cyan-300">Email: <a href="mailto:libconference@vtu.ac.in" class="underline">libconference@vtu.ac.in</a></p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+          <h3 class="text-gold-400 font-bold mb-2">Contact for Information</h3>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li>
+              <strong>Mrs. Sameena Afrin Khan</strong><br>
+              <span class="text-xs text-slate-400">Assistant Librarian</span> • <span class="text-cyan-300">9448738088</span>
+            </li>
+            <li>
+              <strong>Dr. Bhimappa S. H.</strong><br>
+              <span class="text-xs text-slate-400">Assistant Librarian</span> • <span class="text-cyan-300">9945932191</span>
+            </li>
+            <li>
+              <strong>Mrs. Vani Raghuveer</strong><br>
+              <span class="text-xs text-slate-400">Section Officer</span> • <span class="text-cyan-300">9731715764</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+          <h3 class="text-gold-400 font-bold mb-2">Contact for Sponsorship</h3>
+          <p class="font-semibold">Mr. Sangappa C. Putani</p>
+          <p class="text-xs text-slate-400">Junior Assistant</p>
+          <p class="text-sm text-cyan-300 mt-2">Mob.: 9480312949</p>
+          <div class="mt-4 pt-4 border-t border-navy-700 text-xs text-slate-300 space-y-1">
+            <div>Tel: 0831 249 8191</div>
+            <div>Web: <a href="https://consortium.vtu.ac.in" target="_blank" class="text-gold-400 hover:underline">consortium.vtu.ac.in</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 text-xs py-6 px-4 text-center border-t border-navy-800">
+    <p>© 2026–27 Visvesvaraya Technological University (VTU), Belagavi • Department of Library &amp; Information Centre &amp; VTU Consortium.</p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="copy-toast" class="copy-toast fixed bottom-6 right-6 bg-navy-900 text-gold-400 border border-gold-500/40 px-4 py-2.5 rounded-xl shadow-xl text-sm font-medium opacity-0 pointer-events-none translate-y-2 z-50">
+    Copied!
+  </div>
+
+  <script>
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Countdown timer to 25 Feb 2027 09:00 IST
+    const targetDate = new Date('2027-02-25T09:00:00+05:30').getTime();
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '0';
+        document.getElementById('cd-hours').textContent = '0';
+        document.getElementById('cd-minutes').textContent = '0';
+        document.getElementById('cd-seconds').textContent = '0';
+        return;
+      }
+      document.getElementById('cd-days').textContent = Math.floor(diff / (1000 * 60 * 60 * 24));
+      document.getElementById('cd-hours').textContent = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      document.getElementById('cd-minutes').textContent = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      document.getElementById('cd-seconds').textContent = Math.floor((diff % (1000 * 60)) / 1000);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Copy to clipboard
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('copy-toast');
+        toast.textContent = `${label} copied to clipboard`;
+        toast.classList.remove('opacity-0', 'translate-y-2');
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-2');
+        }, 2200);
+      });
+    }
+
+    // Schedule Data
+    const scheduleData = {
+      1: [
+        { time: '09:00 AM – 10:30 AM', title: 'Registration & Breakfast' },
+        { time: '10:30 AM – 11:30 AM', title: 'Vice Chancellor Address to Nodal Officers' },
+        { time: '11:30 AM – 12:00 PM', title: 'Tea Break' },
+        { time: '12:00 PM – 01:30 PM', title: 'Interaction with VTU Consortium Publishers' },
+        { time: '01:30 PM – 02:30 PM', title: 'Lunch' },
+        { time: '02:30 PM – 04:30 PM', title: 'Conference Inauguration Function' },
+        { time: '04:30 PM – 05:30 PM', title: 'Faculty and Librarians Interaction' },
+        { time: '07:30 PM Onwards', title: 'Dinner' }
+      ],
+      2: [
+        { time: '09:00 AM – 11:00 AM', title: 'Technical Session 1' },
+        { time: '11:00 AM – 11:15 AM', title: 'Tea Break' },
+        { time: '11:15 AM – 01:30 PM', title: 'Technical Session 2' },
+        { time: '01:30 PM – 02:30 PM', title: 'Lunch' },
+        { time: '02:30 PM – 04:00 PM', title: 'Technical Session 3' },
+        { time: '04:00 PM – 05:30 PM', title: 'Technical Session 4' },
+        { time: '05:30 PM', title: 'High Tea' },
+        { time: '08:00 PM Onwards', title: 'Dinner' }
+      ],
+      3: [
+        { time: '09:00 AM – 11:00 AM', title: 'Technical Session 5' },
+        { time: '11:00 AM – 11:15 AM', title: 'Tea Break' },
+        { time: '11:15 AM – 01:30 PM', title: 'Technical Session 6' },
+        { time: '01:30 PM – 02:30 PM', title: 'Lunch' },
+        { time: '02:30 PM – 03:30 PM', title: 'Panel Discussion' },
+        { time: '03:30 PM – 04:00 PM', title: 'High Tea' },
+        { time: '04:00 PM – 04:30 PM', title: 'Valedictory Function' }
+      ]
+    };
+
+    function switchDay(day) {
+      [1, 2, 3].forEach(d => {
+        const btn = document.getElementById(`tab-day-${d}`);
+        if (d === day) {
+          btn.className = 'tab-active px-5 py-2.5 rounded-xl border text-sm font-semibold transition';
+        } else {
+          btn.className = 'bg-white text-slate-700 px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold hover:bg-slate-50 transition';
+        }
+      });
+      const container = document.getElementById('schedule-content');
+      container.innerHTML = scheduleData[day].map(item => `
+        <div class="p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-1 hover:bg-slate-50 transition">
+          <span class="text-sm font-mono font-semibold text-ai-teal shrink-0 sm:w-52">${item.time}</span>
+          <span class="text-sm sm:text-base font-medium text-navy-900 flex-1">${item.title}</span>
+        </div>
+      `).join('');
+    }
+    switchDay(1);
+
+    // Committee Directory (2026-27 designations paired with 2025 brochure names)
+    const committeeMembers = [
+      { group: 'Steering Committee', role: 'Chairman, Steering Committee (Principal, UBDTCE, Davanagere)', name: 'Dr. D. P. Nagarajappa' },
+      { group: 'Steering Committee', role: 'EC Member, VTU & Principal, RVCE, Bangalore', name: 'Dr. K. N. Subramanya' },
+      { group: 'Steering Committee', role: 'EC Member, VTU & Principal, BMSCE, Bangalore', name: 'Dr. Bheemsha Arya' },
+      { group: 'Steering Committee', role: 'Academic Senate Member, VTU & Principal, GAT, Bangalore', name: 'Dr. H. B. Balakrishna' },
+      { group: 'Steering Committee', role: 'Dean Academic, VTU & Principal, BMSIT, Bangalore', name: 'Dr. Sanjaya H. A.' },
+      { group: 'Steering Committee', role: 'Academic Senate Member & Principal, JNNCE, Shivamogga', name: 'Dr. Y. Vijaya Kumar' },
+      { group: 'Steering Committee', role: 'Principal, SGBIT, Belagavi', name: 'Dr. B. R. Patagundi' },
+      { group: 'Steering Committee', role: 'Principal, RNSIT, Bangalore', name: 'Dr. Ramesh Babu H. S.' },
+      { group: 'Steering Committee', role: 'Librarian, BEC, Bagalkot', name: 'Dr. Shreekant G. Karkun' },
+      { group: 'Steering Committee', role: 'Chief Librarian, Sir MVIT, Bengaluru', name: 'Dr. Malatesh N. Akki' },
+      { group: 'Steering Committee', role: 'Librarian, CIT, Bangalore', name: 'Dr. C. T. Kantharaja' },
+      { group: 'Steering Committee', role: 'Librarian, KLS GIT, Belagavi', name: 'Dr. Basavaraj Kumbar' },
+      { group: 'Steering Committee', role: 'Librarian, NIE, Mysuru', name: 'Mr. Harish Y. S.' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, AIT, Bengaluru', name: 'Dr. Chimoji R. Marathe' },
+      { group: 'Organizing Committee', role: 'Librarian, PESITM, Shivamogga', name: 'Dr. K. L. Chandrashekar' },
+      { group: 'Organizing Committee', role: 'Librarian, AIT, Bengaluru', name: 'Dr. Usha S. P.' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, BLDEACET, Vijayapura', name: 'Dr. M. M. Bachalapur' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, NHCE, Bengaluru', name: 'Dr. Anitha S. Rai' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, NITTE-MIT, Bengaluru', name: 'Dr. K. C. Gangadhar' },
+      { group: 'Organizing Committee', role: 'Librarian, PESCE, Mandya', name: 'Dr. Kodandarama' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, PDACE, Kalaburagi', name: 'Dr. Mallikarjun V.' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, RVCE, Bengaluru', name: 'Dr. T. R. Sridevi' },
+      { group: 'Organizing Committee', role: 'Librarian, RNSIT, Bengaluru', name: 'Dr. Shobha H. Prasad' },
+      { group: 'Organizing Committee', role: 'Librarian, SCEM, Mangaluru', name: 'Dr. Bharathi K.' },
+      { group: 'Organizing Committee', role: 'Librarian, SVIT, Bengaluru', name: 'Dr. Manjunatha S. R.' },
+      { group: 'Organizing Committee', role: 'Librarian, SVCE, Bengaluru', name: 'Dr. Dundappa Amoji' },
+      { group: 'Organizing Committee', role: 'Chief Librarian, SJEC, Mangalore', name: "Dr. Felcy D'souza" },
+      { group: 'Organizing Committee', role: 'Librarian, TCE, Gadag', name: 'Dr. Manjunath B. Uttarkar' },
+      { group: 'Organizing Committee', role: 'Librarian, MIT, Mysore', name: 'Dr. Chandrashekara J.' },
+      { group: 'Organizing Committee', role: 'Librarian, DSATM, Bengaluru', name: 'Dr. Rudresh D. C.' },
+      { group: 'Organizing Committee', role: 'Librarian, KSSEM, Bengaluru', name: 'Dr. Ambika C. A.' },
+      { group: 'Organizing Committee', role: 'Librarian, GAT, Bengaluru', name: 'Dr. Nagajyothi H. K.' },
+      { group: 'Organizing Committee', role: 'Librarian, VVCE, Mysore', name: 'Dr. Nayana' },
+      { group: 'Organizing Committee', role: 'Librarian, BITM, Ballari', name: 'Dr. Jaffer Basha S.' },
+      { group: 'Organizing Committee', role: 'Librarian, MITE, Mangaluru', name: 'Dr. Santhosh Kumar T. V.' },
+      { group: 'Organizing Committee', role: 'Librarian, DSCE, Bengaluru', name: 'Dr. Madegowda K. R.' },
+      { group: 'Organizing Committee', role: 'Librarian, NCET, Bengaluru', name: 'Mr. Shekar' },
+      { group: 'Organizing Committee', role: 'Librarian, SJBIT, Bengaluru', name: 'Mr. Vinay C.' },
+      { group: 'Organizing Committee', role: 'Librarian, DBIT, Bengaluru', name: 'Mr. Ravi T.' },
+      { group: 'Organizing Committee', role: 'Librarian, GEC, K R Pete', name: 'Mr. Satish M. V.' },
+      { group: 'Organizing Committee', role: 'Librarian, SKSVMACET, Laxmeshwar', name: 'Mr. Mallayya K. Hiremath' }
+    ];
+
+    function renderCommittee(filter = '') {
+      const q = filter.toLowerCase();
+      const filtered = committeeMembers.filter(m =>
+        m.name.toLowerCase().includes(q) || m.role.toLowerCase().includes(q) || m.group.toLowerCase().includes(q)
+      );
+      document.getElementById('committee-list').innerHTML = filtered.map(m => `
+        <div class="p-3.5 rounded-xl bg-white border border-slate-200">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-ai-teal">${m.group}</div>
+          <div class="font-bold text-sm text-navy-900 mt-0.5">${m.name}</div>
+          <div class="text-xs text-slate-600 mt-0.5">${m.role}</div>
+        </div>
+      `).join('') || '<div class="text-sm text-slate-500 col-span-full">No matching members found.</div>';
+    }
+    renderCommittee();
+    document.getElementById('committee-search').addEventListener('input', e => renderCommittee(e.target.value));
+
+    // Hotels Directory
+    const hotels = [
+      { name: 'Fairfield by Marriott', area: 'Gogte Plaza, Belagavi', phone: '+91-831-2416977' },
+      { name: 'UK27', area: 'Ayodhya Nagar, Sadashiv Nagar', phone: '+91 95137 34001 / 34015' },
+      { name: 'Regenta Resort', area: 'Belgaum-Jamboti Rd', phone: '+91 831-2425303 / 79967 99653' },
+      { name: 'The Urban Hive Hotel', area: 'Ramling Khind Rd, Raviwar Peth', phone: '+91-73535-00570 / 831-3500570' },
+      { name: 'Native Hotels', area: 'Khanapur Main Rd, Tilakwadi', phone: '+91 831-2400488' },
+      { name: 'Hotel Sankam Residency', area: 'Airport Road, Gandhi Nagar', phone: '0831-24555820 / +91-95919-83963' },
+      { name: 'Mayur', area: 'Buda Office Road, Ashok Nagar', phone: '+91 831-2424343' },
+      { name: 'Pai', area: 'Opp. Fort Lake, Gandhi Nagar', phone: '+91 831-2425888' },
+      { name: 'Central A Boutique Hotel', area: 'Nehru Nagar', phone: '+91 831-2422456' },
+      { name: 'Royal Ritis', area: 'Azad Nagar', phone: '+91 831-2402235' },
+      { name: 'Lords Eco Inn', area: 'Jijamata Rd, Nehru Nagar', phone: '+91 831-2404114' },
+      { name: 'Hotel Rakshit International', area: 'Near A. M. Shaikh Medical College', phone: '+91 831-2404747' },
+      { name: 'Hotel Sagittarius', area: 'JNMC Road, Nehru Nagar', phone: '+91 831-2424557' },
+      { name: 'Hotel Anupam Lodge & Cafeteria', area: 'Shivaji Rd, Raviwar Peth', phone: '+91 831-2445565' },
+      { name: 'Treebo Elite Residency', area: 'Kirloskar Rd, Ramlingkhind', phone: '+91 93108 86261' },
+      { name: 'Hotel Sanman Deluxe', area: 'College Rd, Kallehol', phone: '+91 831-2444410' },
+      { name: 'Hotel Mayura Malaprabha', area: 'Ashok Nagar, P.B. Rd', phone: 'Contact reception' }
+    ];
+
+    function renderHotels(filter = '') {
+      const q = filter.toLowerCase();
+      const filtered = hotels.filter(h =>
+        h.name.toLowerCase().includes(q) || h.area.toLowerCase().includes(q)
+      );
+      document.getElementById('hotel-list').innerHTML = filtered.map(h => `
+        <div class="p-3.5 rounded-xl bg-white border border-slate-200">
+          <div class="font-bold text-sm text-navy-900">${h.name}</div>
+          <div class="text-xs text-slate-600 mt-0.5">${h.area}</div>
+          <div class="text-xs font-medium text-ai-teal mt-1">${h.phone}</div>
+        </div>
+      `).join('') || '<div class="text-sm text-slate-500 col-span-full">No matching hotels found.</div>';
+    }
+    renderHotels();
+    document.getElementById('hotel-search').addEventListener('input', e => renderHotels(e.target.value));
+  </script>
+</body>
+</html>
