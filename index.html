@@ -50,6 +50,24 @@
       color: #FBBF24;
       border-color: #0B1F3A;
     }
+    .marquee-wrapper {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 1.25rem;
+      width: max-content;
+      animation: scroll-marquee 45s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes scroll-marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
     .copy-toast {
       transition: opacity 0.3s ease, transform 0.3s ease;
     }
@@ -86,6 +104,7 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#gallery" class="hover:text-navy-900 transition">Gallery</a>
         <a href="#about" class="hover:text-navy-900 transition">About</a>
         <a href="#themes" class="hover:text-navy-900 transition">Themes</a>
         <a href="#dates" class="hover:text-navy-900 transition">Dates & Fees</a>
@@ -105,6 +124,7 @@
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#gallery" class="block py-1.5 text-slate-700 hover:text-navy-900">Gallery</a>
       <a href="#about" class="block py-1.5 text-slate-700 hover:text-navy-900">About</a>
       <a href="#themes" class="block py-1.5 text-slate-700 hover:text-navy-900">Themes</a>
       <a href="#dates" class="block py-1.5 text-slate-700 hover:text-navy-900">Dates & Fees</a>
@@ -174,6 +194,97 @@
           <a href="#submission" class="px-7 py-3.5 rounded-xl bg-ai-cyan/20 hover:bg-ai-cyan/30 border border-ai-cyan text-white font-semibold transition">
             Paper Submission Guidelines
           </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery (Scrolling Highlights) -->
+  <section id="gallery" class="py-12 bg-slate-900 border-b border-navy-800 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+      <div>
+        <span class="text-ai-cyan font-semibold uppercase tracking-wider text-xs">Glimpses of VTUNCEL 2025</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Conference Highlights Gallery</h2>
+      </div>
+      <p class="text-xs text-slate-400">Hover over any photo to pause scrolling</p>
+    </div>
+
+    <div class="marquee-wrapper">
+      <div class="marquee-track px-4">
+        <!-- Set 1 -->
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0777.webp" alt="Group photo of VTUNCEL 2025 participants and dignitaries" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Group Photo — Dignitaries &amp; Delegates</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0562.webp" alt="Lamp lighting inauguration ceremony at VTUNCEL 2025" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Inaugural Lamp Lighting Ceremony</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0709.webp" alt="Presidential Address at Dr. A. P. J. Abdul Kalam Auditorium" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Presidential Address by Hon'ble Vice Chancellor</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0703.webp" alt="Vice Chancellor speaking at podium" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Keynote Speech at Jnana Sangama</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0676.webp" alt="Felicitation of dignitaries at VTUNCEL 2025" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Felicitation of Distinguished Guests</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0601.webp" alt="Speaker addressing the conference audience" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Expert Session &amp; Insights</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0591.webp" alt="Dignitaries standing on stage during inauguration" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Organizers &amp; Guests on Stage</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0529.webp" alt="Inaugural dais dignitaries seated on stage" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Inaugural Function — Dignitaries on Dais</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg">
+          <img src="333A0728.webp" alt="Delegates and audience in the auditorium" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Audience &amp; Participating Librarians</div>
+        </div>
+
+        <!-- Set 2 (duplicate for seamless infinite loop) -->
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0777.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Group Photo — Dignitaries &amp; Delegates</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0562.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Inaugural Lamp Lighting Ceremony</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0709.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Presidential Address by Hon'ble Vice Chancellor</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0703.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Keynote Speech at Jnana Sangama</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0676.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Felicitation of Distinguished Guests</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0601.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Expert Session &amp; Insights</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0591.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Organizers &amp; Guests on Stage</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0529.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Inaugural Function — Dignitaries on Dais</div>
+        </div>
+        <div class="w-72 sm:w-80 shrink-0 rounded-xl overflow-hidden border border-white/15 bg-navy-900 shadow-lg" aria-hidden="true">
+          <img src="333A0728.webp" alt="" class="w-full h-52 object-cover" loading="lazy" />
+          <div class="p-3 text-xs text-slate-200 font-medium">Audience &amp; Participating Librarians</div>
         </div>
       </div>
     </div>
